@@ -1,24 +1,24 @@
 Class {
-	#name : 'MyPawn',
+	#name : 'Pawn',
 	#superclass : 'MyPiece',
 	#category : 'Myg-Chess-Core',
 	#package : 'Myg-Chess-Core'
 }
 
 { #category : 'accessing' }
-MyPawn >> id [
+Pawn >> id [
 
 	^ 'P'
 ]
 
 { #category : 'rendering' }
-MyPawn >> renderPieceOn: aSquare [ 
+Pawn >> renderPieceOn: aSquare [ 
 	
 	^ aSquare renderPawn: self
 ]
 
 { #category : 'rendering' }
-MyPawn >> targetSquaresLegal: aBoolean [
+Pawn >> targetSquaresLegal: aBoolean [
 
 	^ (self isWhite
 		   ifTrue: [ { square up } ]
